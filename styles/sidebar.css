@@ -1,0 +1,89 @@
+.sidebar{
+        background-color: rgb(255, 255, 255);
+            color: white;
+            position: fixed;
+            left:0;
+            bottom:0px;
+            top:55px;
+            width: 75px;
+            z-index: 200;
+            padding-top: 5px;
+    }
+  
+    .sidebar-link1, .sidebar-link2,.sidebar-link3
+    , .sidebar-link4, .sidebar-link5, .sidebar-link6{
+    height: 74px;
+    margin-bottom: 1px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    cursor: pointer;
+    }
+
+    .sidebar-link1:hover, .sidebar-link2:hover,.sidebar-link3:hover
+    , .sidebar-link4:hover, .sidebar-link5:hover, .sidebar-link6:hover{
+  background-color: rgb(231, 231, 231);
+}
+.sidebar-link1 img{
+  height: 24px;
+  margin-bottom: 4px;
+}
+    
+.sidebar-link2 img{
+  height: 24px;
+    margin-bottom: 4px;
+
+}
+.sidebar-link3 img{
+  height: 24px;
+    margin-bottom: 4px;
+
+}
+.sidebar-link4 img{
+  height: 24px;
+    margin-bottom: 4px;
+
+}
+.sidebar-link5 img{
+  height: 24px;
+    margin-bottom: 4px;
+
+}
+.sidebar-link6 img{
+  height: 24px;
+    margin-bottom: 4px;
+
+}
+
+.sidebar-link1 div{
+ font-family: roboto, Arial;
+ font-size: 10px;
+ color: black;
+}
+    
+.sidebar-link2 div{
+font-family: roboto, Arial;
+ font-size: 10px;
+ color: black;
+}
+.sidebar-link3 div{
+font-family: roboto, Arial;
+ font-size: 10px;
+ color: black;
+}
+.sidebar-link4 div{
+font-family: roboto, Arial;
+ font-size: 10px;
+ color: black;
+}
+.sidebar-link5 div{
+font-family: roboto, Arial;
+ font-size: 10px;
+ color: black;
+}
+.sidebar-link6 div{
+font-family: roboto, Arial;
+ font-size: 10px;
+ color: black;
+}
